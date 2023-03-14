@@ -82,6 +82,7 @@ t349c349,351
 * flatpak build-finish ffdiaapp --share=network --share=ipc --socket=x11 --socket=pulseaudio --persist=.ffDiaporama --filesystem=\~/Dokumente --filesystem=\~/Downloads --filesystem=\~/Bilder --filesystem=\~/Musik --command=ffDiaporama
 * flatpak build-export ../ffdiarepo ffdiaapp
 * flatpak install --user ffdiarepo fh.frank.u20.ffdiaporama
+* flatpak run fh.frank.u20.ffdiaporama
 
 This website (point 4) helped me: [Flatpak - ArchWiki 1](https://wiki.archlinux.org/title/Flatpak)
 And also [Installation mit debootstrap › Wiki › ubuntuusers.de](https://wiki.ubuntuusers.de/Installation_mit_debootstrap/)
