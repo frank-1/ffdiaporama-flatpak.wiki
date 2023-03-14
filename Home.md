@@ -70,6 +70,7 @@ t349c349,351
 * flatpak build-finish ffdiaruntime
 * flatpak build-export -r …/ffdiarepo ffdiaruntime
 * flatpak install --user ffdiarepo fh.frank.ffdiaruntime
+
 **Dummy app:**
 * flatpak build-init ffdiaapp fh.frank.u20.ffdiaporama fh.frank.ffdiaruntime fh.frank.ffdiaruntime
 * flatpak build-finish ffdiaapp –share=network --share=ipc --socket=x11 --socket=pulseaudio –filesystem=home --command=ffDiaporama
