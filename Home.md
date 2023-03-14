@@ -14,8 +14,8 @@ I went a different way and built my own runtime. I built the packages without th
 * fakechroot chroot myBaseSdk/usr apt-get clean
 * I changed in myBaseSdk/metadata [Application] in [Runtime]
 * flatpak build-finish myBaseSdk
-* flatpak build-export -r …/ffdiarepo myBaseSdk
-* flatpak --user remote-add --no-gpg-verify …/ffdiarepo ffdiarepo
+* flatpak build-export -r ../ffdiarepo myBaseSdk
+* flatpak --user remote-add --no-gpg-verify ../ffdiarepo ffdiarepo
 * flatpak install ffdiarepo fh.frank.myBaseSdk
 * **Runtime test:**
 > * flatpak run --command=/usr/bin/bash --filesystem=home fh.frank.myBaseSdk
