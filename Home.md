@@ -32,15 +32,15 @@ I went a different way and built my own runtime. I built the packages without th
 * flatpak build ffdiaruntime ln -s /usr/usr/lib/apt /usr/lib/apt
 * flatpak build ffdiaruntime ln -s /usr/usr/lib/x86_64-linux-gnu/coreutils /usr/lib/x86_64-linux-gnu/coreutils
 * fakeroot fakechroot chroot ffdiaruntime/usr/
-* nano /etc/apt/sources.list
-* changed in deb http://de.archive.ubuntu.com/ubuntu bionic main restricted universe multiverse
-* apt update
-* apt upgrade
-* apt install ffdiaporama
-* apt install libqt5concurrent5
-* ln -s /usr/usr/lib/locale /usr/lib/locale
-* ln -s /usr/usr/lib/x86_64-linux-gnu/gdk-pixbuf-2.0 /usr/lib/x86_64-linux-gnu/gdk-pixbuf-2.0
-* exit
+> * nano /etc/apt/sources.list
+> * changed in deb http://de.archive.ubuntu.com/ubuntu bionic main restricted universe multiverse
+> * apt update
+> * apt upgrade
+> * apt install ffdiaporama
+> * apt install libqt5concurrent5
+> * ln -s /usr/usr/lib/locale /usr/lib/locale
+> * ln -s /usr/usr/lib/x86_64-linux-gnu/gdk-pixbuf-2.0 /usr/lib/x86_64-linux-gnu/gdk-pixbuf-2.0
+> * exit
 
 **Patching ffdiaporama_2.1+dfsg-1build2_amd64.deb because of ‘Unable to find codec h264’:**
 (Patching can be skipped)
