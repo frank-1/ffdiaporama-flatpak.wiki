@@ -69,13 +69,16 @@ t349c349,351
 **Finishing runtime on Arch Linux with flatpak 1.15:**
 * nano ffdiaruntime/metadata (changed [Application] in [Runtime])
 * flatpak build-finish ffdiaruntime
-* flatpak build-export -r …/ffdiarepo ffdiaruntime
+* flatpak build-export -r ../ffdiarepo ffdiaruntime
 * flatpak install --user ffdiarepo fh.frank.ffdiaruntime
+
+**Test:**
+flatpak run --share=network --share=ipc --socket=x11 --socket=pulseaudio --persist=.ffDiaporama --filesystem=~/Dokumente --filesystem=~/Downloads --filesystem=~/Bilder --filesystem=~/Musik --command=bash fh.frank.ffdiaruntime
 
 **Dummy app:**
 * flatpak build-init ffdiaapp fh.frank.u20.ffdiaporama fh.frank.ffdiaruntime fh.frank.ffdiaruntime
-* flatpak build-finish ffdiaapp –share=network --share=ipc --socket=x11 --socket=pulseaudio --persist=.ffDiaporama --filesystem=\~/Dokumente --filesystem=\~/Downloads --filesystem=\~/Bilder --filesystem=\~/Musik --command=ffDiaporama
-* flatpak build-export …/ffdiarepo ffdiaapp
+* flatpak build-finish ffdiaapp --share=network --share=ipc --socket=x11 --socket=pulseaudio --persist=.ffDiaporama --filesystem=\~/Dokumente --filesystem=\~/Downloads --filesystem=\~/Bilder --filesystem=\~/Musik --command=ffDiaporama
+* flatpak build-export ../ffdiarepo ffdiaapp
 * flatpak install --user ffdiarepo fh.frank.u20.ffdiaporama
 
 This website (point 4) helped me: [Flatpak - ArchWiki 1](https://wiki.archlinux.org/title/Flatpak)
