@@ -22,6 +22,7 @@ I went a different way and built my own runtime. I built the packages without th
 > * exit
 
 **Building ffdiaruntime:**
+* mkdir -p ffdiaruntime/usr
 * flatpak build-init -w ffdiaruntime fh.frank.ffdiaruntime fh.frank.myBaseSdk fh.frank.myBaseSdk
 * flatpak build ffdiaruntime ln -s /usr/usr/share /usr/share
 * flatpak build ffdiaruntime ln -s /usr/usr/include /usr/include
