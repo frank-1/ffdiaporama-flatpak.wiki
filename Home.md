@@ -6,7 +6,7 @@ I went a different way and built my own runtime. I built the packages without th
 * mkdir -p myflatpakbuilddir-u20/myBaseSdk/usr
 * cd myflatpakbuilddir-u20
 * flatpak build-init myBaseSdk fh.frank.myBaseSdk org.kde.Sdk/x86_64/5.12 org.kde.Sdk/x86_64/5.12
-* fakeroot debootstrap --variant=minbase --arch=amd64 focal myBaseSdk/usr http://ubuntu-master.mirror.tudos.de/ubuntu
+* fakechroot fakeroot debootstrap --variant=minbase --arch=amd64 focal myBaseSdk/usr http://de.archive.ubuntu.com/ubuntu/
 * fakeroot fakechroot chroot myBaseSdk/usr apt install nano
 * fakeroot fakechroot chroot myBaseSdk/usr apt install locales
 * nano myBaseSdk/usr/etc/locale.gen and I removed the appropriate comment marks
