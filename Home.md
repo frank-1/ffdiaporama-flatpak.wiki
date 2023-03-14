@@ -12,13 +12,14 @@ I went a different way and built my own runtime. I built the packages without th
 * nano myBaseSdk/usr/etc/locale.gen and I removed the appropriate comment marks
 * fakechroot chroot myBaseSdk/usr locale-gen
 * fakechroot chroot myBaseSdk/usr apt-get clean
+* ln -s -f ../../lib/x86_64-linux-gnu/ld-2.31.so myBaseSdk/usr/usr/lib64/ld-linux-x86-64.so.2
 * I changed in myBaseSdk/metadata [Application] in [Runtime]
 * flatpak build-finish myBaseSdk
 * flatpak build-export -r ../ffdiarepo myBaseSdk
 * flatpak --user remote-add --no-gpg-verify ../ffdiarepo ffdiarepo
 * flatpak install ffdiarepo fh.frank.myBaseSdk
 * **Runtime test:**
-> * flatpak run --command=/usr/bin/bash --filesystem=home fh.frank.myBaseSdk
+> * flatpak run --command=bash fh.frank.myBaseSdk
 > * exit
 
 **Building ffdiaruntime:**
@@ -73,7 +74,7 @@ t349c349,351
 
 **Dummy app:**
 * flatpak build-init ffdiaapp fh.frank.u20.ffdiaporama fh.frank.ffdiaruntime fh.frank.ffdiaruntime
-* flatpak build-finish ffdiaapp –share=network --share=ipc --socket=x11 --socket=pulseaudio –filesystem=home --command=ffDiaporama
+* flatpak build-finish ffdiaapp –share=network --share=ipc --socket=x11 --socket=pulseaudio --perstist=.ffDiaporama --filesystem=~/Dokumnete --filesystem=~/Downloads --filesystem=~/Bilder --filesystem=~/Musik --command=ffDiaporama
 * flatpak build-export …/ffdiarepo ffdiaapp
 * flatpak install --user ffdiarepo fh.frank.u20.ffdiaporama
 
