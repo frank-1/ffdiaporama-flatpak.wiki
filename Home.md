@@ -42,6 +42,7 @@ I went a different way and built my own runtime. I built the packages without th
 * exit
 
 **Patching ffdiaporama_2.1+dfsg-1build2_amd64.deb because of ‘Unable to find codec h264’:**
+(Patching can be skipped)
 * sudo apt-get source ffdiaporama
 * cd ffdiaporama-2.1+dfsg
 * sudo nano src/ffDiaporama/engine/_EncodeVideo.cpp:
