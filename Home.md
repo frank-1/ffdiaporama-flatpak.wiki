@@ -74,7 +74,7 @@ t349c349,351
 
 **Dummy app:**
 * flatpak build-init ffdiaapp fh.frank.u20.ffdiaporama fh.frank.ffdiaruntime fh.frank.ffdiaruntime
-* flatpak build-finish ffdiaapp –share=network --share=ipc --socket=x11 --socket=pulseaudio --perstist=.ffDiaporama --filesystem=~/Dokumnete --filesystem=~/Downloads --filesystem=~/Bilder --filesystem=~/Musik --command=ffDiaporama
+* flatpak build-finish ffdiaapp –share=network --share=ipc --socket=x11 --socket=pulseaudio --persist=.ffDiaporama --filesystem=\~/Dokumente --filesystem=\~/Downloads --filesystem=\~/Bilder --filesystem=\~/Musik --command=ffDiaporama
 * flatpak build-export …/ffdiarepo ffdiaapp
 * flatpak install --user ffdiarepo fh.frank.u20.ffdiaporama
 
