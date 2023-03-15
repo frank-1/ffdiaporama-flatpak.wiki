@@ -60,6 +60,7 @@ t349c349,351
 * sudo apt-get -y build-dep ffdiaporama
 * dpkg-source --commit
 * debuild
+* cd ../
 * cp ffdiaporama_2.1+dfsg-1build2_amd64.deb ffdiaruntime/usr/home/
 * fakeroot fakechroot chroot ffdiaruntime/usr/
 > * apt remove ffdiaporama
