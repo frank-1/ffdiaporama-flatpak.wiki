@@ -67,7 +67,7 @@ t349c349,351
 > * dpkg -i /home/ffdiaporama_2.1+dfsg-1build2_amd64.deb
 > * exit
 
-**Finishing runtime on Arch Linux with flatpak 1.15:**
+**Finishing runtime:**
 * nano ffdiaruntime/metadata (changed [Application] in [Runtime])
 * flatpak build-finish ffdiaruntime
 * flatpak build-export -r ../ffdiarepo ffdiaruntime
