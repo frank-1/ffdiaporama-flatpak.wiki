@@ -74,13 +74,13 @@ t349c349,351
 * flatpak install --user ffdiarepo fh.frank.ffdiaruntime
 
 **Test:**
-* flatpak run --share=network --share=ipc --socket=x11 --socket=pulseaudio --persist=.ffDiaporama --filesystem=\~/Dokumente --filesystem=\~/Downloads --filesystem=\~/Bilder --filesystem=\~/Musik --filesystem=\~/Videos --command=bash fh.frank.ffdiaruntime
+* flatpak run --share=network --share=ipc --socket=x11 --socket=pulseaudio --persist=.ffDiaporama --filesystem=xdg-documents --filesystem=xdg-download --filesystem=xdg-pictures --filesystem=xdg-music --filesystem=xdg-videos --command=bash fh.frank.ffdiaruntime
 * ffDiaporama
 * exit
 
 **Dummy app:**
 * flatpak build-init ffdiaapp fh.frank.u20.ffdiaporama fh.frank.ffdiaruntime fh.frank.ffdiaruntime
-* flatpak build-finish ffdiaapp --share=network --share=ipc --socket=x11 --socket=pulseaudio --persist=.ffDiaporama --filesystem=\~/Dokumente --filesystem=\~/Downloads --filesystem=\~/Bilder --filesystem=\~/Musik --filesystem=\~/Videos --command=ffDiaporama
+* flatpak build-finish ffdiaapp --share=network --share=ipc --socket=x11 --socket=pulseaudio --persist=.ffDiaporama --filesystem=xdg-documents --filesystem=xdg-download --filesystem=xdg-pictures --filesystem=xdg-music --filesystem=xdg-videos --command=ffDiaporama
 * flatpak build-export ../ffdiarepo ffdiaapp
 * flatpak install --user ffdiarepo fh.frank.u20.ffdiaporama
 * flatpak run fh.frank.u20.ffdiaporama
