@@ -1,6 +1,6 @@
 # Building a flatpak package without compiling
 
-I went a different way and built my own runtime. I built the packages without the flatpak-builder. The package of ffDiaporama works with flatpak version 1.15 (Arch Linux) but is not stable yet.
+I went a different way and built my own runtime. I built the packages without the flatpak-builder.
 
 **Building fh.frank.myBaseSdk on Ubuntu 20.04**
 * mkdir -p myflatpakbuilddir-u20/myBaseSdk/usr
